@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "DermaAI: Open Skin Disease Analysis Platform"
+message: "If you use this software, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Maintainer"
+    given-names: "Project"
+    affiliation: "DermaAI Open-Source Project"
+repository-code: "https://github.com/<owner>/<repo>"
+url: "https://github.com/<owner>/<repo>"
+license: MIT
+version: 0.1.0
+date-released: 2026-03-27
+abstract: "DermaAI is an open-source full-stack skin disease analysis platform with a Next.js frontend and Flask prediction API."
+keywords:
+  - skin disease
+  - medical imaging
+  - deep learning
+  - flask
+  - nextjs
